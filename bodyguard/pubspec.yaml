@@ -1,0 +1,93 @@
+name: bodyguard
+description: "Bodyguard"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.1
+  flutter_contacts: ^1.1.9+2
+  share_plus: ^10.0.3
+  url_launcher: ^6.3.1
+  # flutter_local_notifications: ^16.2.0
+  alarm: ^4.0.3
+  permission_handler: ^11.3.1
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+  shared_preferences: ^2.3.2
+  fluttertoast: ^8.2.8
+  flutter_overlay_loader: ^2.0.0
+  firebase_messaging: ^15.1.3
+  timezone: ^0.9.4
+  provider: ^6.1.2
+  http: ^1.2.2
+  geolocator: ^13.0.1
+  dio: ^5.7.0
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  intl_utils: ^2.8.7
+
+
+flutter:
+  generate: true
+
+  uses-material-design: true
+  assets:
+    - assets/android12splash.png
+    - assets/app_icon.png
+    - assets/app_name.png
+    - assets/splash_bg.png
+    - assets/avatar.png
+    - assets/home.png
+    - assets/account_settings.png
+    - assets/notification.png
+    - assets/quick_notification.png
+    - assets/e_contact.png
+    - assets/alarm.png
+    - assets/share.png
+    - assets/feedback.png
+    - assets/privacy.png
+    - assets/logout.png
+    - assets/like.png
+    - assets/unlike.png
+    - assets/alarm_tone.mp3
+
+
+flutter_native_splash:
+  image: assets/android12splash.png
+  #color: "#C65552"
+  background_image: assets/splash_bg.png
+  #color_dark: "#C65552"
+  background_image_dark: assets/splash_bg.png
+  image_dark: assets/android12splash.png
+  #branding_dark: assets/dart_dark.png
+  android_12:
+    # image: assets/splash_bg.png
+    # Splash screen background color.
+    # color: "#C65552"
+    image: assets/android12splash.png
+    #background_image: assets/splash_bg.png
+    android: true
+    ios: true
+    fullscreen: true
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/android12splash.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21

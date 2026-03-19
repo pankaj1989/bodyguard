@@ -1,0 +1,96 @@
+name: bodyguard_protector
+description: "Protector"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.2 <4.0.0'
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.6
+  flutter_native_splash: ^2.3.9
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.3
+  # flutter_local_notifications: ^16.2.0
+  alarm: ^3.0.2
+  permission_handler: ^11.1.0
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.14.0
+  shared_preferences: ^2.2.2
+  fluttertoast: ^8.2.4
+  flutter_overlay_loader: ^2.0.0
+  firebase_messaging: ^14.7.10
+  timezone: ^0.9.2
+  provider: ^6.1.1
+  flutter_launcher_icons: ^0.13.1
+  flutter_callkit_incoming: ^2.0.1+2
+  uuid: ^4.3.3
+  dio: ^5.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  intl_utils: ^2.8.7
+
+flutter:
+  generate: true
+
+  uses-material-design: true
+  assets:
+    - assets/android12splash.png
+    - assets/app_icon.png
+    - assets/app_name.png
+    - assets/splash_bg.png
+    - assets/avatar.png
+    - assets/home.png
+    - assets/account_settings.png
+    - assets/notification.png
+    - assets/quick_notification.png
+    - assets/e_contact.png
+    - assets/alarm.png
+    - assets/share.png
+    - assets/feedback.png
+    - assets/privacy.png
+    - assets/logout.png
+    - assets/like.png
+    - assets/unlike.png
+    - assets/alarm_tone.mp3
+
+flutter_native_splash:
+  image: assets/android12splash.png
+  #color: "#C65552"
+  background_image: assets/splash_bg.png
+  #color_dark: "#C65552"
+  background_image_dark: assets/splash_bg.png
+  image_dark: assets/android12splash.png
+  #branding_dark: assets/dart_dark.png
+  android_12:
+    # image: assets/splash_bg.png
+    # Splash screen background color.
+    # color: "#C65552"
+    image: assets/android12splash.png
+    #background_image: assets/splash_bg.png
+    android: true
+    ios: true
+    fullscreen: true
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/android12splash.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21

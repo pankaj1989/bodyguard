@@ -1,0 +1,35 @@
+# Flutter/Dart
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/pubspec.lock
+
+# Android
+**/.gradle/
+**/local.properties
+**/google-services.json
+**/*.jks
+**/key.properties
+
+# iOS
+**/Pods/
+**/.symlinks/
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+
+# IDE
+**/.idea/
+**/.vscode/
+*.iml
+
+# OS
+.DS_Store
+**/.DS_Store
+untitled folder/
+
+# Misc
+*.log
